@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Fair Guest House in Gulbarga - Modern guest house for weddings, events, and stays with fashion & beauty parlour.">
+<meta name="keywords" content="Fair Guest House, Gulbarga, Kalaburagi, guest house, events, weddings, accommodation">
+<title>Fair Guest House | Gulbarga</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Swiper.js Carousel CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+
+<!-- Razorpay Checkout -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<style>
+  body { font-family:'Roboto', sans-serif; margin:0; background:#f4f4f4; color:#333; scroll-behavior: smooth; }
+  header { background:url('https://via.placeholder.com/1200x400?text=Fair+Guest+House') center/cover no-repeat; height:450px; display:flex; justify-content:center; align-items:center; flex-direction:column; color:white; text-shadow:1px 1px 5px rgba(0,0,0,0.7); }
+  header h1 { font-size:3em; margin-bottom:10px; }
+  header p { font-size:1.2em; }
+
+  nav { display:flex; justify-content:center; background:#34495e; flex-wrap:wrap; }
+  nav a { padding:15px 20px; color:white; font-weight:bold; text-decoration:none; transition:0.3s; }
+  nav a:hover { background:#2c3e50; border-radius:5px; }
+
+  section { padding:60px 20px; max-width:1100px; margin:0 auto; background:white; margin-bottom:20px; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1); }
+  h2 { text-align:center; color:#2c3e50; margin-bottom:30px; }
+  p { margin-bottom:15px; }
+
+  .btn { display:inline-block; padding:12px 25px; background:#e67e22; color:white; border-radius:5px; font-weight:bold; transition:0.3s; }
+  .btn:hover { background:#d35400; }
+
+  /* Swiper Carousel */
+  .swiper { width:100%; padding-bottom:50px; }
+  .swiper-slide img, .swiper-slide iframe { width:100%; height:auto; border-radius:10px; }
+
+  /* Booking Form */
+  form { display:flex; flex-direction:column; gap:15px; max-width:500px; margin:0 auto; }
+  form input, form textarea { padding:12px; border:1px solid #ccc; border-radius:5px; font-size:1em; }
+  form button { padding:12px; background:#e67e22; border:none; border-radius:5px; color:white; font-weight:bold; cursor:pointer; transition:0.3s; }
+  form button:hover { background:#d35400; }
+
+  footer { text-align:center; padding:20px; background:#2c3e50; color:white; }
+
+  iframe { border-radius:10px; }
+
+  @media(max-width:768px){ header h1{ font-size:2em;} nav{flex-direction:column;} }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Fair Guest House, Gulbarga</h1>
+  <p>Modern guest house for events, weddings & stays</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+  <a href="#booking">Booking</a>
+  <a href="#location">Location</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome to Fair Guest House</h2>
+  <p>Experience comfort, convenience, and modern amenities at Fair Guest House in Gulbarga. Perfect for weddings, events, and guest stays. Our establishment also features a fashion and beauty parlour for your style and wellness needs.</p>
+  <div style="text-align:center; margin-top:20px;">
+    <a class="btn" href="#booking">Book Your Stay</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>The Fair Guest House is a newly inaugurated accommodation facility situated on Hagarga Road in Gulbarga. It is designed to cater to various events and functions, including weddings, guest stays, and other social gatherings. The establishment boasts modern interiors and aims to provide comfort and convenience to its guests. The guest house is also home to a fashion and beauty parlour, adding to the amenities offered.</p>
+  <p>Follow us on <a href="https://www.facebook.com/" target="_blank">Facebook</a> and <a href="https://www.instagram.com/" target="_blank">Instagram</a> for updates.</p>
+</section>
+
+<section id="gallery">
+  <h2>Gallery & Virtual Tour</h2>
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="https://via.placeholder.com/600x400?text=Guest+House+1" alt="Guest House 1"></div>
+      <div class="swiper-slide"><img src="https://via.placeholder.com/600x400?text=Guest+House+2" alt="Guest House 2"></div>
+      <div class="swiper-slide"><iframe width="600" height="400" src="https://www.youtube.com/embed/gvJFYdiBt18" title="Virtual Tour" frameborder="0" allowfullscreen></iframe></div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact & Inquiries</h2>
+  <p><strong>Abdul Kaleem:</strong> <a href="tel:+916366695426">6366695426</a></p>
+  <p>For media & promotional inquiries: <strong>GoHash:</strong> <a href="tel:+919113542278">9113542278</a></p>
+</section>
+
+<section id="booking">
+  <h2>Book & Pay</h2>
+  <form id="bookingForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="date" id="checkin" required>
+    <input type="date" id="checkout" required>
+    <textarea id="message" rows="4" placeholder="Additional Details"></textarea>
+    <button type="button" class="btn" onclick="payNow()">Pay & Book</button>
+  </form>
+</section>
+
+<section id="location">
+  <h2>Our Location</h2>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.387680273822!2d76.84076367455491!3d17.329477788182357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc88f2252f5a1b7%3A0x123456789abcdef!2sHagarga%20Road%2C%20Gulbarga!5e0!3m2!1sen!2sin!4v1698270000000!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<footer>
+  <p>&copy; 2025 Fair Guest House, Gulbarga. All Rights Reserved.</p>
+</footer>
+
+<!-- Swiper.js -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper(".mySwiper", {
+    loop:true,
+    pagination: { el: ".swiper-pagination", clickable:true },
+    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+  });
+
+  function payNow() {
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const phone = document.getElementById('phone').value;
+
+    if(!name || !email || !phone){
+      alert('Please fill all required fields!');
+      return;
+    }
+
+    var options = {
+      "key": "YOUR_RAZORPAY_KEY", // Replace with your Razorpay API Key
+      "amount": 50000, // Amount in paise (₹500 = 50000 paise)
+      "currency": "INR",
+      "name": "Fair Guest House",
+      "description": "Booking Payment",
+      "handler": function (response){
+          alert("Payment successful! Payment ID: " + response.razorpay_payment_id);
+          // Optional: save booking info to server
+      },
+      "prefill": {
+          "name": name,
+          "email": email,
+          "contact": phone
+      },
+      "theme": { "color": "#e67e22" }
+    };
+    var rzp1 = new Razorpay(options);
+    rzp1.open();
+  }
+</script>
+
+</body>
+</html>
